@@ -1,7 +1,7 @@
 <?php
 
     class validar_models {
-        private $login="mp"; 
+        private $login="lr"; 
         private $password="1234";
 
         public function validar_user($l,$p){
